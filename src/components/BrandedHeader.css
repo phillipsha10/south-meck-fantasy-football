@@ -1,0 +1,206 @@
+/* South Mecklenburg Branded Header */
+
+.branded-header {
+  background: linear-gradient(135deg, #1a1a1a 0%, #2a2a2a 100%);
+  border-bottom: 5px solid #c41e3a;
+  padding: 3rem 2rem;
+  margin-bottom: 2rem;
+  color: white;
+  position: relative;
+  overflow: hidden;
+}
+
+/* Decorative background elements */
+.branded-header::before {
+  content: '';
+  position: absolute;
+  top: -50%;
+  right: -10%;
+  width: 500px;
+  height: 500px;
+  background: radial-gradient(circle, rgba(196, 30, 58, 0.1) 0%, transparent 70%);
+  border-radius: 50%;
+  pointer-events: none;
+}
+
+/* Logo Section */
+.header-logo-section {
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+  max-width: 1400px;
+  margin: 0 auto;
+  position: relative;
+  z-index: 1;
+  margin-bottom: 2rem;
+}
+
+/* Logo Badge */
+.logo-badge {
+  flex-shrink: 0;
+  background: linear-gradient(135deg, #c41e3a 0%, #8b1428 100%);
+  border: 3px solid #d4af37;
+  border-radius: 12px;
+  padding: 1.5rem;
+  box-shadow: 0 8px 24px rgba(196, 30, 58, 0.3);
+}
+
+.logo-inner {
+  display: flex;
+  gap: 0.5rem;
+  font-size: 2.5rem;
+}
+
+/* Logo Text */
+.logo-text {
+  flex: 1;
+}
+
+.league-title {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 2.5rem;
+  font-weight: 900;
+  color: #d4af37;
+  line-height: 1.2;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  margin: 0;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+.league-tagline {
+  font-size: 0.95rem;
+  color: #c41e3a;
+  margin: 0.5rem 0 0 0;
+  font-weight: 600;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+.league-motto {
+  font-size: 1.1rem;
+  color: #ffffff;
+  margin: 0.25rem 0 0 0;
+  font-style: italic;
+  font-weight: 500;
+}
+
+/* Stats Banner */
+.header-stats {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 1.5rem;
+  background-color: rgba(0, 0, 0, 0.4);
+  padding: 1.5rem;
+  border-radius: 8px;
+  border: 1px solid #c41e3a;
+  flex-wrap: wrap;
+  max-width: 1400px;
+  margin: 0 auto;
+  position: relative;
+  z-index: 1;
+}
+
+.stat-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.25rem;
+}
+
+.stat-label {
+  font-size: 0.8rem;
+  color: #d4af37;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  font-weight: 600;
+  font-family: 'Montserrat', sans-serif;
+}
+
+.stat-value {
+  font-size: 1.8rem;
+  color: #c41e3a;
+  font-weight: 900;
+  font-family: 'Montserrat', sans-serif;
+}
+
+.stat-divider {
+  height: 2.5rem;
+  width: 2px;
+  background: linear-gradient(to bottom, transparent, #c41e3a, transparent);
+}
+
+/* Responsive Design */
+
+@media (max-width: 768px) {
+  .branded-header {
+    padding: 2rem 1rem;
+    margin-bottom: 1.5rem;
+  }
+
+  .header-logo-section {
+    flex-direction: column;
+    text-align: center;
+    gap: 1.5rem;
+    margin-bottom: 1.5rem;
+  }
+
+  .logo-badge {
+    padding: 1rem;
+  }
+
+  .logo-inner {
+    gap: 0.25rem;
+    font-size: 2rem;
+  }
+
+  .league-title {
+    font-size: 1.8rem;
+  }
+
+  .header-stats {
+    gap: 1rem;
+    padding: 1rem;
+  }
+
+  .stat-label {
+    font-size: 0.7rem;
+  }
+
+  .stat-value {
+    font-size: 1.3rem;
+  }
+
+  .stat-divider {
+    height: 2rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .branded-header {
+    padding: 1.5rem 1rem;
+  }
+
+  .header-stats {
+    flex-direction: column;
+    gap: 1rem;
+  }
+
+  .stat-divider {
+    display: none;
+  }
+
+  .league-title {
+    font-size: 1.5rem;
+  }
+}
+
+/* Dark Mode Support */
+.app.dark .branded-header {
+  background: linear-gradient(135deg, #0a0a0a 0%, #1a1a1a 100%);
+}
+
+.app.dark .header-stats {
+  background-color: rgba(255, 255, 255, 0.05);
+}

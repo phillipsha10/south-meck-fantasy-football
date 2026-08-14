@@ -1,0 +1,222 @@
+{
+  "league": {
+    "id": 809120,
+    "name": "South Mecklenburg Fantasy Football League",
+    "season": 2025,
+    "status": "complete",
+    "location": "Charlotte, NC",
+    "established": 2014,
+    "totalSeasons": 12,
+    "totalTeams": 12
+  },
+  "teams": [
+    { "id": 1, "owner": "Stephen Hasty" },
+    { "id": 2, "owner": "Jakob Stewart" },
+    { "id": 3, "owner": "Alex Vesano" },
+    { "id": 4, "owner": "Lee Sutton" },
+    { "id": 5, "owner": "Caleb Cunningham" },
+    { "id": 6, "owner": "Bryan McNinch" },
+    { "id": 7, "owner": "Michael Watnee" },
+    { "id": 8, "owner": "Stephen Cheetham" },
+    { "id": 9, "owner": "Joe Neely" },
+    { "id": 10, "owner": "Jay Darji" },
+    { "id": 11, "owner": "Harrison Phillips" },
+    { "id": 12, "owner": "John Harper" }
+  ],
+  "standings": {
+    "2025": [
+      { "id": 10, "rank": 1, "owner": "Jay Darji", "wins": 11, "losses": 3, "pointsFor": 1559.02, "pointsAgainst": 1409.66, "movesMade": 10 },
+      { "id": 5, "rank": 2, "owner": "Caleb Cunningham", "wins": 9, "losses": 5, "pointsFor": 1492.52, "pointsAgainst": 1364.22, "movesMade": 54 },
+      { "id": 3, "rank": 3, "owner": "Alex Vesano", "wins": 8, "losses": 6, "pointsFor": 1499.9, "pointsAgainst": 1532.02, "movesMade": 13 },
+      { "id": 7, "rank": 4, "owner": "Michael Watnee", "wins": 8, "losses": 6, "pointsFor": 1469.7, "pointsAgainst": 1386.82, "movesMade": 30 },
+      { "id": 9, "rank": 5, "owner": "Joe Neely", "wins": 7, "losses": 7, "pointsFor": 1531.68, "pointsAgainst": 1529.96, "movesMade": 16 },
+      { "id": 6, "rank": 6, "owner": "Bryan McNinch", "wins": 7, "losses": 7, "pointsFor": 1485.06, "pointsAgainst": 1375.8, "movesMade": 14 },
+      { "id": 1, "rank": 7, "owner": "Stephen Hasty", "wins": 7, "losses": 7, "pointsFor": 1455.24, "pointsAgainst": 1421.98, "movesMade": 20 },
+      { "id": 2, "rank": 8, "owner": "Jakob Stewart", "wins": 7, "losses": 7, "pointsFor": 1433.04, "pointsAgainst": 1434.52, "movesMade": 14 },
+      { "id": 8, "rank": 9, "owner": "Stephen Cheetham", "wins": 6, "losses": 8, "pointsFor": 1465.94, "pointsAgainst": 1595.12, "movesMade": 13 },
+      { "id": 4, "rank": 10, "owner": "Lee Sutton", "wins": 6, "losses": 8, "pointsFor": 1314.64, "pointsAgainst": 1407.94, "movesMade": 16 },
+      { "id": 11, "rank": 11, "owner": "Harrison Phillips", "wins": 4, "losses": 10, "pointsFor": 1261.94, "pointsAgainst": 1376.72, "movesMade": 23 },
+      { "id": 12, "rank": 12, "owner": "John Harper", "wins": 4, "losses": 10, "pointsFor": 1233.76, "pointsAgainst": 1367.68, "movesMade": 11 }
+    ],
+    "2024": [
+      { "id": 12, "rank": 1, "owner": "John Harper", "wins": 10, "losses": 4, "pointsFor": 1610.16, "pointsAgainst": 1479.8, "movesMade": 21 },
+      { "id": 3, "rank": 2, "owner": "Alex Vesano", "wins": 10, "losses": 4, "pointsFor": 1593.32, "pointsAgainst": 1488.18, "movesMade": 19 },
+      { "id": 5, "rank": 3, "owner": "Caleb Cunningham", "wins": 8, "losses": 6, "pointsFor": 1512.12, "pointsAgainst": 1342.14, "movesMade": 41 },
+      { "id": 4, "rank": 4, "owner": "Lee Sutton", "wins": 9, "losses": 5, "pointsFor": 1592.76, "pointsAgainst": 1396.58, "movesMade": 18 },
+      { "id": 2, "rank": 5, "owner": "Jakob Stewart", "wins": 10, "losses": 4, "pointsFor": 1463.12, "pointsAgainst": 1383.54, "movesMade": 14 },
+      { "id": 1, "rank": 6, "owner": "Stephen Hasty", "wins": 9, "losses": 5, "pointsFor": 1522.3, "pointsAgainst": 1513.98, "movesMade": 18 },
+      { "id": 6, "rank": 7, "owner": "Bryan McNinch", "wins": 7, "losses": 7, "pointsFor": 1430.64, "pointsAgainst": 1360.88, "movesMade": 13 },
+      { "id": 8, "rank": 8, "owner": "Stephen Cheetham", "wins": 5, "losses": 9, "pointsFor": 1502.12, "pointsAgainst": 1465.92, "movesMade": 14 },
+      { "id": 9, "rank": 9, "owner": "Joe Neely", "wins": 8, "losses": 6, "pointsFor": 1482.02, "pointsAgainst": 1491.16, "movesMade": 22 },
+      { "id": 7, "rank": 10, "owner": "Michael Watnee", "wins": 4, "losses": 10, "pointsFor": 1446.94, "pointsAgainst": 1597.14, "movesMade": 14 },
+      { "id": 11, "rank": 11, "owner": "Harrison Phillips", "wins": 4, "losses": 10, "pointsFor": 1340.76, "pointsAgainst": 1533.54, "movesMade": 17 },
+      { "id": 10, "rank": 12, "owner": "Jay Darji", "wins": 0, "losses": 14, "pointsFor": 1111.68, "pointsAgainst": 1555.08, "movesMade": 10 }
+    ],
+    "2023": [
+      { "id": 7, "rank": 1, "owner": "Michael Watnee", "wins": 12, "losses": 2, "pointsFor": 1612.6, "pointsAgainst": 1392.8, "movesMade": 0 },
+      { "id": 2, "rank": 2, "owner": "Jakob Stewart", "wins": 8, "losses": 6, "pointsFor": 1484.5, "pointsAgainst": 1389.7, "movesMade": 0 },
+      { "id": 8, "rank": 3, "owner": "Stephen Cheetham", "wins": 9, "losses": 5, "pointsFor": 1526.1, "pointsAgainst": 1508.7, "movesMade": 0 },
+      { "id": 1, "rank": 4, "owner": "Stephen Hasty", "wins": 9, "losses": 5, "pointsFor": 1562.2, "pointsAgainst": 1349.8, "movesMade": 0 },
+      { "id": 10, "rank": 5, "owner": "Jay Darji", "wins": 9, "losses": 5, "pointsFor": 1527.8, "pointsAgainst": 1378.2, "movesMade": 0 },
+      { "id": 11, "rank": 6, "owner": "Harrison Phillips", "wins": 8, "losses": 6, "pointsFor": 1534.9, "pointsAgainst": 1501, "movesMade": 0 },
+      { "id": 4, "rank": 7, "owner": "Lee Sutton", "wins": 4, "losses": 10, "pointsFor": 1278.5, "pointsAgainst": 1414.3, "movesMade": 0 },
+      { "id": 9, "rank": 8, "owner": "Joe Neely", "wins": 6, "losses": 8, "pointsFor": 1304.6, "pointsAgainst": 1317.4, "movesMade": 0 },
+      { "id": 5, "rank": 9, "owner": "Caleb Cunningham", "wins": 5, "losses": 9, "pointsFor": 1282.6, "pointsAgainst": 1474.7, "movesMade": 0 },
+      { "id": 12, "rank": 10, "owner": "John Harper", "wins": 6, "losses": 8, "pointsFor": 1379.2, "pointsAgainst": 1372.7, "movesMade": 0 },
+      { "id": 6, "rank": 11, "owner": "Bryan McNinch", "wins": 6, "losses": 8, "pointsFor": 1370.1, "pointsAgainst": 1396.5, "movesMade": 0 },
+      { "id": 3, "rank": 12, "owner": "Alex Vesano", "wins": 2, "losses": 12, "pointsFor": 1225.7, "pointsAgainst": 1593, "movesMade": 0 }
+    ],
+    "2022": [
+      { "id": 9, "rank": 1, "owner": "Joe Neely", "wins": 11, "losses": 3, "pointsFor": 1530.1, "pointsAgainst": 1367.7, "movesMade": 8 },
+      { "id": 5, "rank": 2, "owner": "Caleb Cunningham", "wins": 10, "losses": 4, "pointsFor": 1622.4, "pointsAgainst": 1373.7, "movesMade": 36 },
+      { "id": 4, "rank": 3, "owner": "Lee Sutton", "wins": 9, "losses": 5, "pointsFor": 1231.4, "pointsAgainst": 1256.6, "movesMade": 16 },
+      { "id": 1, "rank": 4, "owner": "Stephen Hasty", "wins": 8, "losses": 6, "pointsFor": 1493.2, "pointsAgainst": 1364.3, "movesMade": 13 },
+      { "id": 11, "rank": 5, "owner": "Harrison Phillips", "wins": 7, "losses": 7, "pointsFor": 1550, "pointsAgainst": 1473.8, "movesMade": 18 },
+      { "id": 6, "rank": 6, "owner": "Bryan McNinch", "wins": 7, "losses": 7, "pointsFor": 1415.8, "pointsAgainst": 1386.1, "movesMade": 22 },
+      { "id": 10, "rank": 7, "owner": "Jay Darji", "wins": 7, "losses": 7, "pointsFor": 1350.5, "pointsAgainst": 1397, "movesMade": 17 },
+      { "id": 2, "rank": 8, "owner": "Jakob Stewart", "wins": 6, "losses": 8, "pointsFor": 1464.4, "pointsAgainst": 1440.7, "movesMade": 15 },
+      { "id": 3, "rank": 9, "owner": "Alex Vesano", "wins": 6, "losses": 8, "pointsFor": 1454.4, "pointsAgainst": 1389.7, "movesMade": 5 },
+      { "id": 7, "rank": 10, "owner": "Michael Watnee", "wins": 6, "losses": 8, "pointsFor": 1351.2, "pointsAgainst": 1467.2, "movesMade": 20 },
+      { "id": 12, "rank": 11, "owner": "John Harper", "wins": 4, "losses": 10, "pointsFor": 1097, "pointsAgainst": 1531.2, "movesMade": 2 },
+      { "id": 8, "rank": 12, "owner": "Stephen Cheetham", "wins": 3, "losses": 11, "pointsFor": 1215, "pointsAgainst": 1327.4, "movesMade": 7 }
+    ],
+    "2021": [
+      { "id": 11, "rank": 1, "owner": "Harrison Phillips", "wins": 8, "losses": 6, "pointsFor": 1454.9, "pointsAgainst": 1435.9, "movesMade": 0 },
+      { "id": 1, "rank": 2, "owner": "Stephen Hasty", "wins": 9, "losses": 5, "pointsFor": 1501, "pointsAgainst": 1365, "movesMade": 0 },
+      { "id": 2, "rank": 3, "owner": "Jakob Stewart", "wins": 7, "losses": 7, "pointsFor": 1692.4, "pointsAgainst": 1502.4, "movesMade": 0 },
+      { "id": 8, "rank": 4, "owner": "Stephen Cheetham", "wins": 11, "losses": 3, "pointsFor": 1624.7, "pointsAgainst": 1336, "movesMade": 0 },
+      { "id": 3, "rank": 5, "owner": "Alex Vesano", "wins": 8, "losses": 6, "pointsFor": 1461.2, "pointsAgainst": 1462.6, "movesMade": 0 },
+      { "id": 12, "rank": 6, "owner": "John Harper", "wins": 8, "losses": 6, "pointsFor": 1441, "pointsAgainst": 1404.8, "movesMade": 0 },
+      { "id": 6, "rank": 7, "owner": "Bryan McNinch", "wins": 7, "losses": 7, "pointsFor": 1487.5, "pointsAgainst": 1483.4, "movesMade": 0 },
+      { "id": 5, "rank": 8, "owner": "Caleb Cunningham", "wins": 6, "losses": 8, "pointsFor": 1373.7, "pointsAgainst": 1441.5, "movesMade": 0 },
+      { "id": 10, "rank": 9, "owner": "Jay Darji", "wins": 5, "losses": 8, "pointsFor": 1361.3, "pointsAgainst": 1441.8, "movesMade": 0 },
+      { "id": 7, "rank": 10, "owner": "Michael Watnee", "wins": 5, "losses": 9, "pointsFor": 1462.8, "pointsAgainst": 1528.2, "movesMade": 0 },
+      { "id": 4, "rank": 11, "owner": "Lee Sutton", "wins": 5, "losses": 9, "pointsFor": 1360.5, "pointsAgainst": 1575.5, "movesMade": 0 },
+      { "id": 9, "rank": 12, "owner": "Joe Neely", "wins": 4, "losses": 9, "pointsFor": 1196.5, "pointsAgainst": 1440.4, "movesMade": 0 }
+    ],
+    "2020": [
+      { "id": 3, "rank": 1, "owner": "Alex Vesano", "wins": 10, "losses": 3, "pointsFor": 1281.7, "pointsAgainst": 1132.5, "movesMade": 0 },
+      { "id": 4, "rank": 2, "owner": "Lee Sutton", "wins": 9, "losses": 4, "pointsFor": 1386.4, "pointsAgainst": 1301.2, "movesMade": 0 },
+      { "id": 8, "rank": 3, "owner": "Stephen Cheetham", "wins": 8, "losses": 5, "pointsFor": 1305.2, "pointsAgainst": 1230.9, "movesMade": 0 },
+      { "id": 9, "rank": 4, "owner": "Joe Neely", "wins": 8, "losses": 5, "pointsFor": 1345.4, "pointsAgainst": 1233.2, "movesMade": 0 },
+      { "id": 2, "rank": 5, "owner": "Jakob Stewart", "wins": 8, "losses": 5, "pointsFor": 1281.3, "pointsAgainst": 1173.9, "movesMade": 0 },
+      { "id": 1, "rank": 6, "owner": "Stephen Hasty", "wins": 5, "losses": 8, "pointsFor": 1195, "pointsAgainst": 1239.4, "movesMade": 0 },
+      { "id": 6, "rank": 7, "owner": "Bryan McNinch", "wins": 4, "losses": 9, "pointsFor": 1121.5, "pointsAgainst": 1253.3, "movesMade": 0 },
+      { "id": 11, "rank": 8, "owner": "Harrison Phillips", "wins": 6, "losses": 7, "pointsFor": 1249.7, "pointsAgainst": 1267.4, "movesMade": 0 },
+      { "id": 5, "rank": 9, "owner": "Caleb Cunningham", "wins": 1, "losses": 12, "pointsFor": 1125.7, "pointsAgainst": 1381.8, "movesMade": 0 },
+      { "id": 12, "rank": 10, "owner": "John Harper", "wins": 6, "losses": 7, "pointsFor": 1194.2, "pointsAgainst": 1272.5, "movesMade": 0 }
+    ],
+    "2019": [
+      { "id": 6, "rank": 1, "owner": "Bryan McNinch", "wins": 11, "losses": 2, "pointsFor": 1375.1, "pointsAgainst": 1148.5, "movesMade": 0 },
+      { "id": 2, "rank": 2, "owner": "Jakob Stewart", "wins": 8, "losses": 5, "pointsFor": 1287.3, "pointsAgainst": 1150.6, "movesMade": 0 },
+      { "id": 1, "rank": 3, "owner": "Stephen Hasty", "wins": 9, "losses": 4, "pointsFor": 1297.5, "pointsAgainst": 1193, "movesMade": 0 },
+      { "id": 8, "rank": 4, "owner": "Stephen Cheetham", "wins": 8, "losses": 5, "pointsFor": 1267.8, "pointsAgainst": 1210, "movesMade": 0 },
+      { "id": 4, "rank": 5, "owner": "Lee Sutton", "wins": 5, "losses": 8, "pointsFor": 1191.6, "pointsAgainst": 1270.9, "movesMade": 0 },
+      { "id": 9, "rank": 6, "owner": "Joe Neely", "wins": 5, "losses": 8, "pointsFor": 1257.6, "pointsAgainst": 1332.7, "movesMade": 0 },
+      { "id": 5, "rank": 7, "owner": "Caleb Cunningham", "wins": 5, "losses": 8, "pointsFor": 1124.3, "pointsAgainst": 1096.5, "movesMade": 0 },
+      { "id": 3, "rank": 8, "owner": "Alex Vesano", "wins": 5, "losses": 8, "pointsFor": 1201.4, "pointsAgainst": 1360.5, "movesMade": 0 },
+      { "id": 12, "rank": 9, "owner": "John Harper", "wins": 4, "losses": 9, "pointsFor": 1056, "pointsAgainst": 1146.5, "movesMade": 0 },
+      { "id": 11, "rank": 10, "owner": "Harrison Phillips", "wins": 5, "losses": 8, "pointsFor": 1140.8, "pointsAgainst": 1290.2, "movesMade": 0 }
+    ],
+    "2018": [
+      { "id": 2, "rank": 1, "owner": "Jakob Stewart", "wins": 9, "losses": 4, "pointsFor": 1378.3, "pointsAgainst": 1270, "movesMade": 26 },
+      { "id": 4, "rank": 2, "owner": "Lee Sutton", "wins": 10, "losses": 3, "pointsFor": 1452, "pointsAgainst": 1218.9, "movesMade": 11 },
+      { "id": 6, "rank": 3, "owner": "Bryan McNinch", "wins": 8, "losses": 5, "pointsFor": 1362.5, "pointsAgainst": 1190.8, "movesMade": 26 },
+      { "id": 5, "rank": 4, "owner": "Caleb Cunningham", "wins": 9, "losses": 4, "pointsFor": 1438.7, "pointsAgainst": 1262.5, "movesMade": 43 },
+      { "id": 3, "rank": 5, "owner": "Alex Vesano", "wins": 7, "losses": 6, "pointsFor": 1256.7, "pointsAgainst": 1154.9, "movesMade": 8 },
+      { "id": 1, "rank": 6, "owner": "Stephen Hasty", "wins": 7, "losses": 6, "pointsFor": 1299.2, "pointsAgainst": 1261.1, "movesMade": 14 },
+      { "id": 11, "rank": 7, "owner": "Harrison Phillips", "wins": 7, "losses": 6, "pointsFor": 1468.7, "pointsAgainst": 1431.7, "movesMade": 11 },
+      { "id": 8, "rank": 8, "owner": "Stephen Cheetham", "wins": 2, "losses": 11, "pointsFor": 978.3, "pointsAgainst": 1340.3, "movesMade": 11 },
+      { "id": 9, "rank": 9, "owner": "Joe Neely", "wins": 5, "losses": 8, "pointsFor": 1191, "pointsAgainst": 1378.5, "movesMade": 4 },
+      { "id": 12, "rank": 10, "owner": "John Harper", "wins": 1, "losses": 12, "pointsFor": 1012.9, "pointsAgainst": 1329.6, "movesMade": 0 }
+    ],
+    "2017": [
+      { "id": 5, "rank": 1, "owner": "Caleb Cunningham", "wins": 7, "losses": 6, "pointsFor": 1193.7, "pointsAgainst": 1125.5, "movesMade": 39 },
+      { "id": 1, "rank": 2, "owner": "Stephen Hasty", "wins": 10, "losses": 3, "pointsFor": 1293.3, "pointsAgainst": 1146.5, "movesMade": 20 },
+      { "id": 8, "rank": 3, "owner": "Stephen Cheetham", "wins": 8, "losses": 5, "pointsFor": 1087, "pointsAgainst": 1043.6, "movesMade": 15 },
+      { "id": 3, "rank": 4, "owner": "Alex Vesano", "wins": 11, "losses": 2, "pointsFor": 1283.6, "pointsAgainst": 971.6, "movesMade": 11 },
+      { "id": 12, "rank": 5, "owner": "John Harper", "wins": 6, "losses": 7, "pointsFor": 1165.5, "pointsAgainst": 1225.2, "movesMade": 0 },
+      { "id": 2, "rank": 6, "owner": "Jakob Stewart", "wins": 5, "losses": 8, "pointsFor": 1086.3, "pointsAgainst": 1234.9, "movesMade": 21 },
+      { "id": 11, "rank": 7, "owner": "Harrison Phillips", "wins": 3, "losses": 10, "pointsFor": 1133.9, "pointsAgainst": 1261.9, "movesMade": 4 },
+      { "id": 4, "rank": 8, "owner": "Lee Sutton", "wins": 7, "losses": 6, "pointsFor": 1182.3, "pointsAgainst": 1156, "movesMade": 11 },
+      { "id": 6, "rank": 9, "owner": "Bryan McNinch", "wins": 4, "losses": 9, "pointsFor": 1052.1, "pointsAgainst": 1198.8, "movesMade": 17 },
+      { "id": 9, "rank": 10, "owner": "Joe Neely", "wins": 4, "losses": 9, "pointsFor": 1074, "pointsAgainst": 1187.7, "movesMade": 8 }
+    ],
+    "2016": [
+      { "id": 2, "rank": 1, "owner": "Jakob Stewart", "wins": 10, "losses": 3, "pointsFor": 1255.9, "pointsAgainst": 1132.5, "movesMade": 32 },
+      { "id": 1, "rank": 2, "owner": "Stephen Hasty", "wins": 8, "losses": 5, "pointsFor": 1368.5, "pointsAgainst": 1248.8, "movesMade": 26 },
+      { "id": 5, "rank": 3, "owner": "Caleb Cunningham", "wins": 9, "losses": 4, "pointsFor": 1356.1, "pointsAgainst": 1221.6, "movesMade": 38 },
+      { "id": 3, "rank": 4, "owner": "Alex Vesano", "wins": 7, "losses": 6, "pointsFor": 1224.1, "pointsAgainst": 1253.3, "movesMade": 10 },
+      { "id": 6, "rank": 5, "owner": "Bryan McNinch", "wins": 7, "losses": 6, "pointsFor": 1181.9, "pointsAgainst": 1252.8, "movesMade": 14 },
+      { "id": 9, "rank": 6, "owner": "Joe Neely", "wins": 6, "losses": 7, "pointsFor": 1204.9, "pointsAgainst": 1105.4, "movesMade": 7 },
+      { "id": 11, "rank": 7, "owner": "Harrison Phillips", "wins": 3, "losses": 10, "pointsFor": 1087.8, "pointsAgainst": 1232, "movesMade": 5 },
+      { "id": 8, "rank": 8, "owner": "Stephen Cheetham", "wins": 7, "losses": 6, "pointsFor": 1158.3, "pointsAgainst": 1132, "movesMade": 9 },
+      { "id": 4, "rank": 9, "owner": "Lee Sutton", "wins": 3, "losses": 10, "pointsFor": 1033.9, "pointsAgainst": 1164.9, "movesMade": 4 },
+      { "id": 12, "rank": 10, "owner": "John Harper", "wins": 5, "losses": 8, "pointsFor": 1065.9, "pointsAgainst": 1194, "movesMade": 0 }
+    ],
+    "2015": [
+      { "id": 5, "rank": 1, "owner": "Caleb Cunningham", "wins": 8, "losses": 5, "pointsFor": 1306.8, "pointsAgainst": 1211, "movesMade": 44 },
+      { "id": 6, "rank": 2, "owner": "Bryan McNinch", "wins": 7, "losses": 6, "pointsFor": 1117.6, "pointsAgainst": 1075.4, "movesMade": 20 },
+      { "id": 12, "rank": 3, "owner": "John Harper", "wins": 9, "losses": 4, "pointsFor": 1290.4, "pointsAgainst": 1248.6, "movesMade": 9 },
+      { "id": 4, "rank": 4, "owner": "Lee Sutton", "wins": 8, "losses": 5, "pointsFor": 1170.5, "pointsAgainst": 1079.5, "movesMade": 14 },
+      { "id": 3, "rank": 5, "owner": "Alex Vesano", "wins": 7, "losses": 6, "pointsFor": 1054.7, "pointsAgainst": 1173.5, "movesMade": 17 },
+      { "id": 11, "rank": 6, "owner": "Harrison Phillips", "wins": 6, "losses": 7, "pointsFor": 1256.1, "pointsAgainst": 1307.6, "movesMade": 19 },
+      { "id": 8, "rank": 7, "owner": "Stephen Cheetham", "wins": 5, "losses": 8, "pointsFor": 1211.6, "pointsAgainst": 1223.2, "movesMade": 11 },
+      { "id": 9, "rank": 8, "owner": "Joe Neely", "wins": 6, "losses": 7, "pointsFor": 1348.3, "pointsAgainst": 1345, "movesMade": 4 },
+      { "id": 1, "rank": 9, "owner": "Stephen Hasty", "wins": 3, "losses": 10, "pointsFor": 1271.8, "pointsAgainst": 1378.6, "movesMade": 10 },
+      { "id": 2, "rank": 10, "owner": "Jakob Stewart", "wins": 6, "losses": 7, "pointsFor": 1200.9, "pointsAgainst": 1186.3, "movesMade": 24 }
+    ],
+    "2014": [
+      { "id": 4, "rank": 1, "owner": "Lee Sutton", "wins": 8, "losses": 5, "pointsFor": 1217.7, "pointsAgainst": 1182.9, "movesMade": 20 },
+      { "id": 1, "rank": 2, "owner": "Stephen Hasty", "wins": 7, "losses": 6, "pointsFor": 1205.8, "pointsAgainst": 1291, "movesMade": 12 },
+      { "id": 6, "rank": 3, "owner": "Bryan McNinch", "wins": 7, "losses": 6, "pointsFor": 1288.3, "pointsAgainst": 1223.3, "movesMade": 12 },
+      { "id": 11, "rank": 4, "owner": "Harrison Phillips", "wins": 8, "losses": 5, "pointsFor": 1245.8, "pointsAgainst": 1150.6, "movesMade": 10 },
+      { "id": 5, "rank": 5, "owner": "Caleb Cunningham", "wins": 6, "losses": 7, "pointsFor": 1299, "pointsAgainst": 1209.7, "movesMade": 31 },
+      { "id": 2, "rank": 6, "owner": "Jakob Stewart", "wins": 6, "losses": 7, "pointsFor": 1296, "pointsAgainst": 1282.9, "movesMade": 13 },
+      { "id": 3, "rank": 7, "owner": "Alex Vesano", "wins": 7, "losses": 6, "pointsFor": 1122.6, "pointsAgainst": 1215.5, "movesMade": 13 },
+      { "id": 12, "rank": 8, "owner": "John Harper", "wins": 5, "losses": 8, "pointsFor": 1276.5, "pointsAgainst": 1345, "movesMade": 17 },
+      { "id": 9, "rank": 9, "owner": "Joe Neely", "wins": 6, "losses": 7, "pointsFor": 1202.5, "pointsAgainst": 1203.7, "movesMade": 8 },
+      { "id": 8, "rank": 10, "owner": "Stephen Cheetham", "wins": 5, "losses": 8, "pointsFor": 1194.6, "pointsAgainst": 1244.2, "movesMade": 9 }
+    ]
+  },
+  "history": {
+    "champions": [
+      { "year": 2025, "champion": "Caleb Cunningham", "runnerUp": "Jay Darji" },
+      { "year": 2024, "champion": "John Harper", "runnerUp": "Alex Vesano" },
+      { "year": 2023, "champion": "Michael Watnee", "runnerUp": "Jakob Stewart" },
+      { "year": 2022, "champion": "Bryan McNinch", "runnerUp": "Joe Neely" },
+      { "year": 2021, "champion": "Harrison Phillips", "runnerUp": "Stephen Hasty" },
+      { "year": 2020, "champion": "Alex Vesano", "runnerUp": "Lee Sutton" },
+      { "year": 2019, "champion": "Bryan McNinch", "runnerUp": "Jakob Stewart" },
+      { "year": 2018, "champion": "Jakob Stewart", "runnerUp": "Lee Sutton" },
+      { "year": 2017, "champion": "Caleb Cunningham", "runnerUp": "Stephen Hasty" },
+      { "year": 2016, "champion": "Jakob Stewart", "runnerUp": "Stephen Hasty" },
+      { "year": 2015, "champion": "Caleb Cunningham", "runnerUp": "Bryan McNinch" },
+      { "year": 2014, "champion": "Lee Sutton", "runnerUp": "Stephen Hasty" }
+    ]
+  },
+  "stats": {
+    "benchPoints": [
+      { "rank": 1, "team": "Jay Darji", "week1": 70.1, "week2": 69.12, "week3": 83.22, "week4": 78.44, "week5": 53.68, "week6": 39.86, "total": 394.42, "avg": 63.8 },
+      { "rank": 2, "team": "Joe Neely", "week1": 68.32, "week2": 64.1, "week3": 66.02, "week4": 65.66, "week5": 40.86, "week6": 32.44, "total": 337.4, "avg": 51.245 },
+      { "rank": 3, "team": "Bryan McNinch", "week1": 78.8, "week2": 58.8, "week3": 61.8, "week4": 103.36, "week5": 38.74, "week6": 31.4, "total": 372.9, "avg": 58.825 },
+      { "rank": 4, "team": "Stephen Hasty", "week1": 59.82, "week2": 30.5, "week3": 31.7, "week4": 72.4, "week5": 32.4, "week6": 38.3, "total": 265.12, "avg": 43.7 },
+      { "rank": 5, "team": "John Harper", "week1": 48.26, "week2": 69.82, "week3": 57.64, "week4": 51, "week5": 47.92, "week6": 10.2, "total": 284.84, "avg": 41.69 },
+      { "rank": 6, "team": "Caleb Cunningham", "week1": 46.7, "week2": 49.7, "week3": 44.2, "week4": 49.3, "week5": 38.74, "week6": 41, "total": 269.64, "avg": 43.31 },
+      { "rank": 7, "team": "Stephen Cheetham", "week1": 35.3, "week2": 45.3, "week3": 29, "week4": 49.26, "week5": 8.4, "week6": 33, "total": 200.26, "avg": 29.915 },
+      { "rank": 8, "team": "Jakob Stewart", "week1": 81.82, "week2": 39.12, "week3": 59, "week4": 37.6, "week5": 27.3, "week6": 9, "total": 253.84, "avg": 33.225 },
+      { "rank": 9, "team": "Michael Watnee", "week1": 59, "week2": 21.6, "week3": 29, "week4": 24.9, "week5": 46.8, "week6": 36.64, "total": 217.94, "avg": 34.335 },
+      { "rank": 10, "team": "Lee Sutton", "week1": 46.6, "week2": 43.06, "week3": 26.5, "week4": 23.7, "week5": 32.02, "week6": 39.02, "total": 210.9, "avg": 30.31 },
+      { "rank": 11, "team": "Alex Vesano", "week1": 38.2, "week2": 40.68, "week3": 33.22, "week4": 59.48, "week5": 11.6, "week6": 42.88, "total": 226.06, "avg": 36.795 },
+      { "rank": 12, "team": "Harrison Phillips", "week1": 9.7, "week2": 18.4, "week3": 8.6, "week4": 10.6, "week5": 2.9, "week6": 41, "total": 91.2, "avg": 15.775 }
+    ],
+    "weekly": [
+      { "week": 1, "mostPoints": "Jakob Stewart", "pointsScored": 111.62, "bestPerformance": "Josh Allen (Alex) - 38.8 points", "matchupOfWeek": "Cheetham v Sutton - 102.58 to 102.32", "bestPickup": "N/A", "worstPerformance": "Ravens D -7 (Harrison)" },
+      { "week": 2, "mostPoints": "Stephen Cheetham", "pointsScored": 131.28, "bestPerformance": "Amon St. Brown (Bryan) - 34.7 points", "matchupOfWeek": "Watnee vs Cunningham - 111 to 109", "bestPickup": "Juwan Johnson (Joe) - 13.4", "worstPerformance": "Xavier Legette 0.3 (Harrison)" },
+      { "week": 3, "mostPoints": "Alex Vesano", "pointsScored": 137.32, "bestPerformance": "Vikings D (Alex) - 32 points", "matchupOfWeek": "Vesano v Cheetham - 137 to 95", "bestPickup": "Seahawks D (Caleb) - 17", "worstPerformance": "CeeDee Lamb 0 (Lee)" },
+      { "week": 4, "mostPoints": "Stephen Cheetham", "pointsScored": 128.18, "bestPerformance": "Ashton Jeanty (Wattz) - 32.5 points", "matchupOfWeek": "Stewart v Sutton - 112.8 to 112.62", "bestPickup": "Woody Marks (Jakob) - 23", "worstPerformance": "Packers D -5 (Hasty)" },
+      { "week": 5, "mostPoints": "Bryan McNinch", "pointsScored": 135.78, "bestPerformance": "Rico Dowdle (Hasty) - 30.9 points", "matchupOfWeek": "Cheetham v Neely 119.16 to 118.04", "bestPickup": "Rico Dowdle (Hasty) - 30.9", "worstPerformance": "Seahawks D -5 (B-Man)" },
+      { "week": 6, "mostPoints": "Joe Neely", "pointsScored": 135.46, "bestPerformance": "Bijan Robinson (Hasty) - 32.8 points", "matchupOfWeek": "Stewart v Watnee - 101.68 v 99.12", "bestPickup": "Eddy Pineiro (Harrison) -18 points", "worstPerformance": "Puka Nacua - 3.8 (Cheetham)" }
+    ]
+  }
+}
